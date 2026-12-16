@@ -1,0 +1,8 @@
+{
+  "name": "華KUS — 文化大學校園專注夥伴",
+  "description": "專為中國文化大學華岡人打造的遊戲化專注計時、校園跑圖、匿名電波與陽明山神獸養成應用。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

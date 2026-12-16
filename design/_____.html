@@ -1,0 +1,219 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>好友專注房 — 華KUS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="804828a20423ed83===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-violet': '#5B21B6',
+        'brand-gold': '#FDC425',
+        'brand-lime': '#D9F99D',
+        'brand-coral': '#F97316',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'light-primary': '#420093',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5B21B6',
+        'light-on-primary-container': '#EADDFF',
+        'light-secondary': '#785A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDC425',
+        'light-on-secondary-container': '#3F2E00',
+        'light-tertiary': '#582200',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCA',
+        'light-on-tertiary-container': '#552100',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FEF7FF',
+        'light-on-background': '#1D1A23',
+        'light-surface': '#FEF7FF',
+        'light-surface-dim': '#DFD7E4',
+        'light-surface-bright': '#FEF7FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F1FD',
+        'light-surface-container': '#F3EBF8',
+        'light-surface-container-high': '#EDE5F2',
+        'light-surface-container-highest': '#E7E0EC',
+        'light-on-surface': '#1D1A23',
+        'light-surface-variant': '#E8DFF2',
+        'light-on-surface-variant': '#4A4453',
+        'light-outline': '#7B7485',
+        'light-outline-variant': '#CCC3D6',
+        'light-inverse-surface': '#322F38',
+        'light-inverse-on-surface': '#F6EEFB',
+        'light-inverse-primary': '#D3BBFF',
+        'dark-primary': '#D3BBFF',
+        'dark-on-primary': '#3F008D',
+        'dark-primary-container': '#5B21B6',
+        'dark-on-primary-container': '#EADDFF',
+        'dark-secondary': '#FFCA45',
+        'dark-on-secondary': '#3F2E00',
+        'dark-secondary-container': '#E4AE00',
+        'dark-on-secondary-container': '#251A00',
+        'dark-tertiary': '#FFB690',
+        'dark-on-tertiary': '#552100',
+        'dark-tertiary-container': '#7C3300',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15121A',
+        'dark-on-background': '#E7E0EC',
+        'dark-surface': '#15121A',
+        'dark-surface-dim': '#15121A',
+        'dark-surface-bright': '#3B3741',
+        'dark-surface-container-lowest': '#100D15',
+        'dark-surface-container-low': '#1D1A23',
+        'dark-surface-container': '#211E27',
+        'dark-surface-container-high': '#2C2831',
+        'dark-surface-container-highest': '#37333C',
+        'dark-on-surface': '#E7E0EC',
+        'dark-surface-variant': '#4A4453',
+        'dark-on-surface-variant': '#CCC3D6',
+        'dark-outline': '#958E9F',
+        'dark-outline-variant': '#4A4453',
+        'dark-inverse-surface': '#E7E0EC',
+        'dark-inverse-on-surface': '#322F38',
+        'dark-inverse-primary': '#713DCC',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Boogaloo"', 'sans-serif'],
+        'headline': ['"Boogaloo"', 'sans-serif'],
+        'title': ['"Capriola"', 'sans-serif'],
+        'body': ['"Capriola"', 'sans-serif'],
+        'label': ['"Capriola"', 'sans-serif'],
+        'mono': ['"Sometype Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Boogaloo&amp;family=Capriola&amp;family=Noto+Sans+TC:wght@400;500;700&amp;family=Sometype+Mono:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-primary-container text-light-on-primary font-body">
+  <div class="min-h-screen max-w-md mx-auto bg-light-primary-container flex flex-col justify-between relative overflow-hidden">
+    <!-- Top Bar + Participants -->
+    <header class="relative z-10 px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="返回" onclick="window.location.href=&#39;../home-overview/HomeOverview.html&#39;" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-primary border-2 border-b-4 border-light-outline-variant shadow-sm active:border-b-2 active:translate-y-0.5 transition-transform duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        </button>
+
+        <h1 class="font-title text-title-lg text-light-on-primary" data-design-text-token="title-lg">文化人開捲房！</h1>
+
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="邀請好友" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-primary border-2 border-b-4 border-light-outline-variant shadow-sm active:border-b-2 active:translate-y-0.5 transition-transform duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person_add</span>
+        </button>
+      </div>
+
+      <!-- Participant Avatars Pill -->
+      <div class="flex items-center justify-center gap-gutter-sm py-gutter-sm px-gutter-md rounded-full bg-light-surface-container-lowest/15 self-center">
+        <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" role="img" aria-label="梅花鹿" class="w-10 h-10 rounded-full overflow-hidden border-2 border-light-secondary-container bg-light-surface-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBTMgnTYe2_fK7D6OQIzIcGfi1XbBJajO4OhK2dboFCcrIXS8cKykdFut4YtOPKFLoPwxpGlvrCrq05QJF6ddAXySPBPLEKwY3OK8ql9F24SpK7yIrsou0cIuZs6O8RbxgtQ67ljaYiseNyGOAsWTx-1QQqezGWkfQr-g0cUsxUX7eDdjuVEgcpfKI6Qoez_dFMye9Gm1elPsb-KqdZkNrAQLr4DW0_OAOuN3WOoKwu8U2A0feFSp8P6m6Mdg" alt="梅花鹿" class="w-full h-full object-cover" data-stitch-original-src="55b59bde188770fe===../../images/mascot_deer_avatar.jpg">
+        </div>
+        <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" role="img" aria-label="藍鵲" class="w-10 h-10 rounded-full overflow-hidden border-2 border-light-surface-container-lowest bg-light-surface-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-YclYvbwNkfHG_3EDpyMRlx8bDlpNx5KvfCWUQ8xx8jFUf1AqdORKL7K5vJSPSgoKexl4VhydL0WwsuLjKVhpQ93i_o-VSmCg3aYKKdKCWzBorBcidZmUJH5-nWrgT7sKbliaFXxzsjCzNe3SzJNy_iIyp7kpPvOj7yv8noiBh1wjqjXL4hrpbq_yaNZL6YKkAM26Ci0ETYgeT-3je0OVOpJRt3PLN8BqiB4s60hA03osaSKPkijPH01Uxw" alt="藍鵲" class="w-full h-full object-cover" data-stitch-original-src="331706ef012b64ed===../../images/mascot_blue_magpie.jpg">
+        </div>
+        <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" role="img" aria-label="台灣獼猴" class="w-10 h-10 rounded-full overflow-hidden border-2 border-light-surface-container-lowest bg-light-surface-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBCnQwmPomzEeNa7VU4nFtsJd2i6bWM0g5DH7QiTvI_LEK3TEWYzWXuaFRr1XrYgd-__diqLgSvi0cqm_Cw8NPUpOWh1eFLvV5geXvLD6YB2sWoasbcQfoLt8048s2HIU-TMy9lHZK2VowmtHVV1SkL3eLf5lGPiiXZ9dYXX0DlrR6DE_BlxdU9hUcmpLVZA-xjbneh__VG2ZR6N86yfm3cptTHqfXAGN8wXLrLFIIL28MhUSJKQYHpOiW6PiuYNw" alt="台灣獼猴" class="w-full h-full object-cover" data-stitch-original-src="cb0499ff1041c513===../../images/mascot_monkey_avatar.jpg">
+        </div>
+        <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container border-2 border-light-on-secondary-container/20">
+          <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">+2</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Center Trio Illustration -->
+    <main class="relative z-10 px-page-margin flex-1 flex flex-col items-center justify-center py-gutter-md">
+      <div class="w-full rounded-xl overflow-hidden shadow-lg border-2 border-light-on-primary/30">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZlXC8fIt2lqzqWZD382OFhFNm9EsJsq55VC434MroYkGXxV_9PSrCOLGJsrkNIqwPqjwglWuML19zO9LHUz7psKFdZsEQej_bOSnKQ62KQVk6vsUT1XLMGilUhg7W-Rf07nskB0BIY7zQFWTwC81tptG27P4791RKTAsmZfVvA1VAwuMZcwC_77WwVtmDw_HjtmatGAXIl-y5JrGqsLNFnUk6XCeC7beHOeL5A5a8SQSOAuoYN9pNWb0" alt="華KUS 三隻萌寵夥伴一起專注加油" class="w-full h-64 object-cover" data-stitch-original-src="8ebfff1b2d088921===../../images/mascot_trio_room.jpg">
+      </div>
+    </main>
+
+    <!-- Bottom Focus Room Control Sheet -->
+    <footer class="relative z-10 px-page-margin pb-gutter-lg">
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-light-surface-container-lowest text-light-on-surface p-gutter-xl shadow-xl border-2 border-light-outline-variant flex flex-col items-center text-center gap-gutter-md">
+        <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">local_fire_department</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">開肝倒數中...</span>
+        </div>
+
+        <div class="font-mono text-mono-lg-mobile text-light-primary tabular-nums" data-design-text-token="mono-lg-mobile">
+          25:00
+        </div>
+
+        <p class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">
+          撐過這波早八，期末歐趴直接穩了！
+        </p>
+
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary border-2 border-b-4 border-light-on-surface shadow-md hover:bg-light-primary-container active:border-b-2 active:translate-y-0.5 transition-transform duration-state-change ease-state-change">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">先撤了 (離開房間)</span>
+        </button>
+      </article>
+    </footer>
+  </div>
+
+
+</body></html>
