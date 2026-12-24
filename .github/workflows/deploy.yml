@@ -37,11 +37,8 @@ jobs:
 
       - name: Build production bundle
         run: npm run build
-
-      - name: Setup GitHub Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
+        env:
+          VITE_BASE_PATH: /huakus/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
