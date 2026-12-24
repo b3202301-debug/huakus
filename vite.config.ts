@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/-kus/',
+    base: process.env.VITE_BASE_PATH || '/huakus/',
     plugins: [
       react(),
       tailwindcss(),
