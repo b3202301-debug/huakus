@@ -1,5 +1,6 @@
 {
   "name": "react-example",
+  "description": "華KUS — 文化大學校園專注夥伴（React + Vite + TypeScript + Tailwind CSS）",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -7,7 +8,7 @@
     "dev": "vite --port=3000 --host=0.0.0.0",
     "build": "vite build",
     "preview": "vite preview",
-    "clean": "rm -rf dist server.js",
+    "clean": "node -e \"import('node:fs').then(fs => { fs.rmSync('dist', { recursive: true, force: true }); fs.rmSync('server.js', { force: true }); })\"",
     "lint": "tsc --noEmit"
   },
   "dependencies": {
